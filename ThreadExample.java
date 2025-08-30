@@ -1,22 +1,22 @@
-class myThread extends Thread {
+class MyThread extends Thread {
     public void run() {
+        for (int i = 0; i < 3; i++) {
+            System.err.println("Running");
+        }
 
-        System.out.println("The Thread is running ");
-
-        try
-
-        {
+        try {
             Thread.sleep(500);
-
-        } catch (InterruptedException e) {
-            System.out.println("There is Interruption ");
+        } catch (InterruptedException i) {
+            System.out.println("Interruption");
         }
     }
+}
 
-public class ThreadExample{
+public class ThreadExample {
     public static void main(String[] args) {
-        
-    myThread t=new myThread();
-    t.start();
+
+        MyThread t = new MyThread();
+        t.start();
+
     }
 }
